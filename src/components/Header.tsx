@@ -13,13 +13,13 @@ export default function Header() {
   return (
     <div>
       <nav className="bg-amber-900 py-4 px-8">
-        <div className="flax items-center justify-between container">
-          <div className="flax items-center font-bold">
+        <div className="flex items-center justify-between container">
+          <div className="flex items-center font-bold">
             <Link href="/">
               <div className="text-lg text-amber-50">Clerk App</div>
             </Link>
           </div>
-          <div className="flax items-center font-bold">
+          <div className="flex items-center font-bold">
             <SignedOut>
               <div className="text-gray-300 hover:text-white mr-4">
                 <SignInButton />
